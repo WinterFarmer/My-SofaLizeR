@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#D96A3B" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0" />
+      <stop offset="18%" stop-color="#FF6B2B" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#FF6B2B" stop-opacity="0.95" />
+      <stop offset="82%" stop-color="#FF6B2B" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#FF6B2B" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D96A3B" stop-opacity="0" />
+      <stop offset="20%" stop-color="#D96A3B" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#D96A3B" stop-opacity="0.75" />
+      <stop offset="80%" stop-color="#D96A3B" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#D96A3B" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="wave3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C2562B" stop-opacity="0" />
+      <stop offset="22%" stop-color="#C2562B" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#C2562B" stop-opacity="0.55" />
+      <stop offset="78%" stop-color="#C2562B" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#C2562B" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <radialGradient id="textBackdrop" cx="50%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0.82" />
+      <stop offset="65%" stop-color="#0D1117" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <filter id="softGlow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect width="1200" height="360" rx="16" fill="#0D1117" />
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="15.25" fill="none" stroke="#262C36" stroke-width="1.5" />
+  <rect width="1200" height="360" rx="16" fill="url(#ambientGlow)" />
+
+  
+  <g fill="none" stroke-linecap="round" filter="url(#softGlow)">
+    
+    <path d="M 40 180 C 210 180, 310 120, 490 170 C 660 218, 770 250, 920 185 C 1020 142, 1080 180, 1160 180" stroke="url(#wave3)" stroke-width="2" />
+    
+    <path d="M 40 180 C 180 180, 290 252, 460 216 C 610 185, 690 105, 845 142 C 980 175, 1050 180, 1160 180" stroke="url(#wave2)" stroke-width="2.6" />
+    
+    <path d="M 40 180 C 190 180, 275 102, 435 138 C 580 170, 650 245, 795 208 C 940 170, 1030 180, 1160 180" stroke="url(#wave1)" stroke-width="3.2" />
+  </g>
+
+  
+  <ellipse cx="600" cy="182" rx="340" ry="95" fill="url(#textBackdrop)" />
+
+  
+  <text x="600" y="176" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-0.5">
+    My SofaLizeR
+  </text>
+
+  <text x="600" y="214" text-anchor="middle" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="6">
+    BINAURAL AUDIO RENDERING
+  </text>
+</svg>
