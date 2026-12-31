@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My SofaLizeR</string>
+
+    <!-- Header & Sections -->
+    <string name="header_title">My SofaLizeR</string>
+    <string name="cd_reset">Reset pengaturan</string>
+    <string name="cd_edit_video">Ganti video</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_thumbnail">Thumbnail video</string>
+    <string name="section_source">SUMBER</string>
+    <string name="btn_add_movie">Tambah Film</string>
+
+    <!-- Configuration Rows -->
+    <string name="label_hrtf_profile">Profil HRTF</string>
+    <string name="label_custom_eq">Custom EQ</string>
+    <string name="label_output">Output</string>
+    <string name="label_save_to">Simpan ke</string>
+    <string name="action_change">ubah</string>
+    <string name="btn_start_render">Mulai Render</string>
+    <string name="footer_github_issues">Laporkan masalah di GitHub</string>
+
+    <!-- Audio Metadata & Badges -->
+    <string name="audio_probing">Menganalisis audio&#8230;</string>
+    <string name="audio_meta_format">%1$s - %2$d Channel</string>
+    <string name="audio_meta_unknown">Audio tidak dikenali</string>
+    <string name="badge_not_dolby">bukan audio Dolby</string>
+
+    <!-- Modal 1: HRTF Profile -->
+    <string name="modal_hrtf_title">Profil HRTF</string>
+    <string name="hrtf_aachen_iem">Aachen (IEM)</string>
+    <string name="hrtf_ari_headphone">ARI (Headphone)</string>
+    <string name="hrtf_ari_iem">ARI (IEM)</string>
+    <string name="hrtf_ircam_bili_iem">IRCAM BiLi (IEM)</string>
+    <string name="hrtf_kemar_headphone">KEMAR (Headphone)</string>
+    <string name="hrtf_kemar_iem">KEMAR (IEM)</string>
+    <string name="hrtf_sadie_ii_iem">SADIE II (IEM)</string>
+    <string name="hrtf_custom_choose">Kustom (pilih file)</string>
+    <string name="hrtf_footer_html">Anda dapat mengunduh profil HRTF lainnya di &lt;a href=\"https://www.sofaconventions.org/mediawiki/index.php?title=Files\"&gt;sofaconventions.org&lt;/a&gt;</string>
+
+    <!-- On-Demand HRTF Download & Delete -->
+    <string name="toast_hrtf_download_failed">Unduhan gagal. Periksa koneksi internet Anda.</string>
+    <string name="dialog_delete_hrtf_title">Hapus Profil Lokal?</string>
+    <string name="dialog_delete_hrtf_message">Hapus file \"%1$s\" (%2$s) dari penyimpanan perangkat?</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="toast_hrtf_deleted">Profil lokal dihapus: %1$s</string>
+
+    <!-- Modal 2: Custom EQ -->
+    <string name="modal_eq_title">Custom EQ</string>
+    <string name="eq_off">Mati</string>
+    <string name="eq_choose_file">Pilih file (.txt)</string>
+    <string name="eq_footer_html">Buat dan dapatkan Custom EQ Anda di &lt;a href=\"https://autoeq.app\"&gt;autoeq.app&lt;/a&gt;</string>
+
+    <!-- Modal 3: Output -->
+    <string name="modal_output_title">Output</string>
+    <string name="output_mux_mkv">Mux ke MKV</string>
+    <string name="output_separate_flac">FLAC Terpisah</string>
+    <string name="output_separate_wav">WAV Terpisah</string>
+
+    <!-- Progress Dialog -->
+    <string name="progress_title">Merender Audio&#8230;</string>
+    <string name="progress_init">Menginisialisasi kompresi &amp; HRTF&#8230;</string>
+    <string name="progress_rendering">Merender: %1$s (%2$s)</string>
+    <string name="btn_cancel">Batal</string>
+
+    <!-- File Picker & Toasts -->
+    <string name="picker_choose_file">Pilih File</string>
+    <string name="toast_reset">Pengaturan direset</string>
+    <string name="toast_select_video">Silakan pilih file video terlebih dahulu!</string>
+    <string name="toast_select_hrtf">Silakan pilih profil HRTF terlebih dahulu!</string>
+    <string name="toast_select_output">Silakan pilih format output terlebih dahulu!</string>
+    <string name="toast_hrtf_load_error">Gagal memuat preset HRTF: %1$s</string>
+    <string name="toast_render_cancelled">Rendering dibatalkan!</string>
+    <string name="toast_render_success">Sukses! Tersimpan di: %1$s</string>
+    <string name="toast_render_failed">Rendering gagal (Kode keluar: %1$d)</string>
+    <string name="toast_error">Error: %1$s</string>
+</resources>

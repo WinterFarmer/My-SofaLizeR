@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#0D1117</color>
+    <color name="bg_card">#161B22</color>
+    <color name="bg_card_inner">#0D1117</color>
+    <color name="border_subtle">#262C36</color>
+    <color name="divider_subtle">#262C36</color>
+
+    <color name="accent_orange">#D96A3B</color>
+    <color name="accent_orange_light">#EE9D74</color>
+    <color name="accent_orange_grad_start">#E07B4C</color>
+    <color name="accent_orange_grad_end">#C2562B</color>
+    <color name="accent_orange_tint">#24D96A3B</color>
+    <color name="accent_orange_border_soft">#7AD96A3B</color>
+
+    <color name="btn_render_ready_bg">#221714</color>
+    <color name="btn_render_ready_border">#FF6B2B</color>
+    <color name="btn_render_disabled_text">#545D68</color>
+    <color name="text_footer_muted">#6E7681</color>
+
+    <color name="text_primary">#F0F6FC</color>
+    <color name="text_option">#D0D7DE</color>
+    <color name="text_secondary">#8B949E</color>
+    <color name="text_muted">#7D8590</color>
+    <color name="btn_start_text">#12151B</color>
+
+    <color name="badge_dolby_bg">#1B7F4C</color>
+    <color name="badge_non_dolby_bg">#C92A2A</color>
+    <color name="badge_text">#FFFFFF</color>
+    <color name="duration_overlay_bg">#B80D1117</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

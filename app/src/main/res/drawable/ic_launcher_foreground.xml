@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back Spatial Azimuth Ring (cx=54, cy=57, rx=31, ry=11.5, rotate=-22) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="57"
+        android:rotation="-22">
+        <!-- Soft glow halo (simulasi feGaussianBlur) -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M23,57 A31,11.5 0 1,0 85,57 A31,11.5 0 1,0 23,57 Z"
+            android:strokeAlpha="0.14"
+            android:strokeColor="#FF7A3D"
+            android:strokeWidth="7.0" />
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M23,57 A31,11.5 0 1,0 85,57 A31,11.5 0 1,0 23,57 Z"
+            android:strokeAlpha="0.28"
+            android:strokeColor="#FF7A3D"
+            android:strokeWidth="4.2" />
+        <!-- Crisp Orbit Ring with linear gradient -->
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M23,57 A31,11.5 0 1,0 85,57 A31,11.5 0 1,0 23,57 Z"
+            android:strokeWidth="2.2">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:startX="23"
+                    android:startY="68.5"
+                    android:endX="85"
+                    android:endY="45.5"
+                    android:type="linear">
+                    <item android:color="#73C2562B" android:offset="0.0" />
+                    <item android:color="#FFFF7A3D" android:offset="0.5" />
+                    <item android:color="#FFFF6B2B" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+
+    <!-- Surround Channel Nodes (5.1 / 7.1) -->
+    <!-- Soft glow halos for main nodes -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FF7A3D"
+        android:pathData="M25.5,62.9 A5.6,5.6 0 1,0 25.5,74.1 A5.6,5.6 0 1,0 25.5,62.9 Z" />
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#FF7A3D"
+        android:pathData="M82.5,39.9 A5.6,5.6 0 1,0 82.5,51.1 A5.6,5.6 0 1,0 82.5,39.9 Z" />
+
+    <!-- Crisp Surround Channel Nodes -->
+    <path
+        android:fillColor="#FF7A3D"
+        android:pathData="M25.5,65.7 A2.8,2.8 0 1,0 25.5,71.3 A2.8,2.8 0 1,0 25.5,65.7 Z" />
+    <path
+        android:fillColor="#FF7A3D"
+        android:pathData="M82.5,42.7 A2.8,2.8 0 1,0 82.5,48.3 A2.8,2.8 0 1,0 82.5,42.7 Z" />
+    <path
+        android:fillColor="#D96A3B"
+        android:pathData="M67,63.4 A2.1,2.1 0 1,0 67,67.6 A2.1,2.1 0 1,0 67,63.4 Z" />
+    <path
+        android:fillAlpha="0.7"
+        android:fillColor="#D96A3B"
+        android:pathData="M40.5,46.7 A1.8,1.8 0 1,0 40.5,50.3 A1.8,1.8 0 1,0 40.5,46.7 Z" />
+
+    <!-- Studio Headphone Silhouette -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M36,55 V50 A18,18 0 0,1 72,50 V55"
+        android:strokeColor="#F0F6FC"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M39.5,49.5 A14.5,14.5 0 0,1 68.5,49.5"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#FF6B2B"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+
+    <!-- Ear Cups (x=31.5/68, y=51, w=8.5, h=17, rx=4.2) -->
+    <path
+        android:fillColor="#F0F6FC"
+        android:pathData="M35.7,51 H35.8 A4.2,4.2 0 0,1 40,55.2 V63.8 A4.2,4.2 0 0,1 35.8,68 H35.7 A4.2,4.2 0 0,1 31.5,63.8 V55.2 A4.2,4.2 0 0,1 35.7,51 Z" />
+    <path
+        android:fillColor="#F0F6FC"
+        android:pathData="M72.2,51 H72.3 A4.2,4.2 0 0,1 76.5,55.2 V63.8 A4.2,4.2 0 0,1 72.3,68 H72.2 A4.2,4.2 0 0,1 68,63.8 V55.2 A4.2,4.2 0 0,1 72.2,51 Z" />
+
+    <!-- Inner Cushion Accent (x=38/67.6, y=54, w=2.4, h=11, rx=1.2) -->
+    <path
+        android:fillColor="#D96A3B"
+        android:pathData="M39.2,54 A1.2,1.2 0 0,1 40.4,55.2 V63.8 A1.2,1.2 0 0,1 39.2,65 A1.2,1.2 0 0,1 38,63.8 V55.2 A1.2,1.2 0 0,1 39.2,54 Z" />
+    <path
+        android:fillColor="#D96A3B"
+        android:pathData="M68.8,54 A1.2,1.2 0 0,1 70,55.2 V63.8 A1.2,1.2 0 0,1 68.8,65 A1.2,1.2 0 0,1 67.6,63.8 V55.2 A1.2,1.2 0 0,1 68.8,54 Z" />
+</vector>

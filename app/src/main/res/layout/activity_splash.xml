@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117">
+
+    <!-- Latar Live Waveform Halus -->
+    <com.winterfarmer.mysofalizer.SplashWaveformView
+        android:id="@+id/splashWaveform"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Judul & Slogan di Tengah -->
+    <LinearLayout
+        android:id="@+id/splashBrandContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp">
+
+        <TextView
+            android:id="@+id/tvSplashTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:letterSpacing="-0.01"
+            android:shadowColor="#B30D1117"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="10"
+            android:text="My SofaLizeR"
+            android:textColor="#F0F6FC"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSplashSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif-medium"
+            android:letterSpacing="0.22"
+            android:shadowColor="#CC0D1117"
+            android:shadowDx="0"
+            android:shadowDy="1"
+            android:shadowRadius="6"
+            android:text="BINAURAL AUDIO RENDERING"
+            android:textColor="#B0B8C1"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Footer Bawah -->
+    <TextView
+        android:id="@+id/tvSplashFooter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="36dp"
+        android:fontFamily="sans-serif"
+        android:letterSpacing="0.06"
+        android:text="by WinterFarmer"
+        android:textColor="#6E7681"
+        android:textSize="12sp" />
+
+</FrameLayout>

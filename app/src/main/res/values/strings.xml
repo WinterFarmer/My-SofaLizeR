@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My SofaLizeR</string>
+
+    <!-- Header & Sections -->
+    <string name="header_title">My SofaLizeR</string>
+    <string name="cd_reset">Reset settings</string>
+    <string name="cd_edit_video">Change video</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_thumbnail">Video thumbnail</string>
+    <string name="section_source">SOURCE</string>
+    <string name="btn_add_movie">Add Your Movie</string>
+
+    <!-- Configuration Rows -->
+    <string name="label_hrtf_profile">HRTF Profile</string>
+    <string name="label_custom_eq">Custom EQ</string>
+    <string name="label_output">Output</string>
+    <string name="label_save_to">Save to</string>
+    <string name="action_change">change</string>
+    <string name="btn_start_render">Start Render</string>
+    <string name="footer_github_issues">Report an issue on GitHub</string>
+
+    <!-- Audio Metadata & Badges -->
+    <string name="audio_probing">Analyzing audio&#8230;</string>
+    <string name="audio_meta_format">%1$s - %2$d Channel</string>
+    <string name="audio_meta_unknown">Unknown audio</string>
+    <string name="badge_not_dolby">not Dolby audio</string>
+
+    <!-- Modal 1: HRTF Profile -->
+    <string name="modal_hrtf_title">HRTF Profile</string>
+    <string name="hrtf_aachen_iem">Aachen (IEM)</string>
+    <string name="hrtf_ari_headphone">ARI (Headphone)</string>
+    <string name="hrtf_ari_iem">ARI (IEM)</string>
+    <string name="hrtf_ircam_bili_iem">IRCAM BiLi (IEM)</string>
+    <string name="hrtf_kemar_headphone">KEMAR (Headphone)</string>
+    <string name="hrtf_kemar_iem">KEMAR (IEM)</string>
+    <string name="hrtf_sadie_ii_iem">SADIE II (IEM)</string>
+    <string name="hrtf_custom_choose">Custom (choose file)</string>
+    <string name="hrtf_footer_html">You can download more HRTF profiles at &lt;a href=\"https://www.sofaconventions.org/mediawiki/index.php?title=Files\"&gt;sofaconventions.org&lt;/a&gt;</string>
+
+    <!-- On-Demand HRTF Download & Delete -->
+    <string name="toast_hrtf_download_failed">Download failed. Check your internet connection.</string>
+    <string name="dialog_delete_hrtf_title">Delete Local Profile?</string>
+    <string name="dialog_delete_hrtf_message">Delete downloaded \"%1$s\" (%2$s) from device storage?</string>
+    <string name="btn_delete">Delete</string>
+    <string name="toast_hrtf_deleted">Deleted local profile: %1$s</string>
+
+    <!-- Modal 2: Custom EQ -->
+    <string name="modal_eq_title">Custom EQ</string>
+    <string name="eq_off">Off</string>
+    <string name="eq_choose_file">Choose file (.txt)</string>
+    <string name="eq_footer_html">Create and get your Custom EQ at &lt;a href=\"https://autoeq.app\"&gt;autoeq.app&lt;/a&gt;</string>
+
+    <!-- Modal 3: Output -->
+    <string name="modal_output_title">Output</string>
+    <string name="output_mux_mkv">Mux to MKV</string>
+    <string name="output_separate_flac">Separate FLAC</string>
+    <string name="output_separate_wav">Separate WAV</string>
+
+    <!-- Progress Dialog -->
+    <string name="progress_title">Rendering Audio&#8230;</string>
+    <string name="progress_init">Initializing compression &amp; HRTF&#8230;</string>
+    <string name="progress_rendering">Rendering: %1$s (%2$s)</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- File Picker & Toasts -->
+    <string name="picker_choose_file">Choose File</string>
+    <string name="toast_reset">Settings reset</string>
+    <string name="toast_select_video">Please select a video file first!</string>
+    <string name="toast_select_hrtf">Please select an HRTF profile first!</string>
+    <string name="toast_select_output">Please select an output format first!</string>
+    <string name="toast_hrtf_load_error">Failed to load HRTF preset: %1$s</string>
+    <string name="toast_render_cancelled">Rendering cancelled!</string>
+    <string name="toast_render_success">Success! Saved to: %1$s</string>
+    <string name="toast_render_failed">Rendering failed (Exit code: %1$d)</string>
+    <string name="toast_error">Error: %1$s</string>
+</resources>

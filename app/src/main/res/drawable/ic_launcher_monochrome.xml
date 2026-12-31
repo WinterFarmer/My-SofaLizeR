@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back Spatial Azimuth Ring -->
+    <group
+        android:pivotX="54"
+        android:pivotY="57"
+        android:rotation="-22">
+        <path
+            android:fillColor="@android:color/transparent"
+            android:pathData="M23,57 A31,11.5 0 1,0 85,57 A31,11.5 0 1,0 23,57 Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.2" />
+    </group>
+
+    <!-- Surround Channel Nodes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25.5,65.7 A2.8,2.8 0 1,0 25.5,71.3 A2.8,2.8 0 1,0 25.5,65.7 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82.5,42.7 A2.8,2.8 0 1,0 82.5,48.3 A2.8,2.8 0 1,0 82.5,42.7 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,63.4 A2.1,2.1 0 1,0 67,67.6 A2.1,2.1 0 1,0 67,63.4 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40.5,46.7 A1.8,1.8 0 1,0 40.5,50.3 A1.8,1.8 0 1,0 40.5,46.7 Z" />
+
+    <!-- Studio Headphone Silhouette -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M36,55 V50 A18,18 0 0,1 72,50 V55"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Ear Cups -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35.7,51 H35.8 A4.2,4.2 0 0,1 40,55.2 V63.8 A4.2,4.2 0 0,1 35.8,68 H35.7 A4.2,4.2 0 0,1 31.5,63.8 V55.2 A4.2,4.2 0 0,1 35.7,51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72.2,51 H72.3 A4.2,4.2 0 0,1 76.5,55.2 V63.8 A4.2,4.2 0 0,1 72.3,68 H72.2 A4.2,4.2 0 0,1 68,63.8 V55.2 A4.2,4.2 0 0,1 72.2,51 Z" />
+</vector>
